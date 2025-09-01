@@ -1,0 +1,18 @@
+{
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "linkedProjects": ["examples/leptos-example/Cargo.toml"],
+        "procMacro": {
+          "enable": true
+        }
+      }
+    }
+    // "kotlin-lsp": {
+    //   "binary": {
+    //     "path": "kotlin-lsp",
+    //     "arguments": ["--stdio"]
+    //   }
+    // }
+  }
+}

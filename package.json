@@ -1,0 +1,52 @@
+{
+  "name": "tauri-plugin-intent-api",
+  "version": "0.1.0",
+  "author": "Tauri Plugin Intent Contributors",
+  "description": "Tauri plugin for opening Android Intents and system default handlers on desktop platforms",
+  "keywords": [
+    "tauri",
+    "plugin",
+    "intent",
+    "android",
+    "cross-platform",
+    "phone",
+    "email",
+    "sms"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-repo/tauri-plugin-intent"
+  },
+  "homepage": "https://github.com/your-repo/tauri-plugin-intent#readme",
+  "bugs": {
+    "url": "https://github.com/your-repo/tauri-plugin-intent/issues"
+  },
+  "type": "module",
+  "types": "./dist-js/index.d.ts",
+  "main": "./dist-js/index.cjs",
+  "module": "./dist-js/index.js",
+  "exports": {
+    "types": "./dist-js/index.d.ts",
+    "import": "./dist-js/index.js",
+    "require": "./dist-js/index.cjs"
+  },
+  "files": [
+    "dist-js",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "prepublishOnly": "pnpm build",
+    "pretest": "pnpm build"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^12.0.0",
+    "rollup": "^4.9.6",
+    "typescript": "^5.3.3",
+    "tslib": "^2.6.2"
+  }
+}
