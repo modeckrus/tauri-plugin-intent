@@ -1,20 +1,31 @@
+
 [package]
 name = "tauri-plugin-intent"
 version = "0.1.0"
-authors = ["You"]
-description = ""
 edition = "2021"
 rust-version = "1.77.2"
+authors = ["Modeck Rus <modeckrus.official.page@gmail.com>"]
+description = "Tauri plugin for handling Android and iOS intents."
+categories = ["api-bindings", "tauri-plugin", "mobile", "android", "ios"]
+keywords = ["tauri", "plugin", "intent", "android", "ios"]
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/modeckrus/tauri-plugin-intent"
+homepage = "https://github.com/modeckrus/tauri-plugin-intent"
+documentation = "https://docs.rs/tauri-plugin-intent"
 exclude = ["/examples", "/dist-js", "/guest-js", "/node_modules"]
 links = "tauri-plugin-intent"
+
 
 [dependencies]
 tauri = { version = "2.7.0" }
 serde = "1.0"
 thiserror = "2"
 
+
 [target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
-opener = "0.5"
+opener = "0.8.2"
+
 
 [build-dependencies]
 tauri-plugin = { version = "2.3.1", features = ["build"] }
